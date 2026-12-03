@@ -41,5 +41,22 @@
     "description": "Discover free and experimental browser games from independent creators.",
     "featured": false,
     "status": "active"
+  },
+  {
+    "id": "ant-games",
+    "name": "Ant Games",
+    "url": "https://antgames.ai/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Indie",
+      "Browser",
+      "3D",
+      "Strategy",
+      "Simulation"
+    ],
+    "description": "Free, no pay to win, no sign-up original browser games playable on desktop and mobile.",
+    "featured": false,
+    "status": "active"
   }
 ]
