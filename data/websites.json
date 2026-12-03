@@ -83,7 +83,20 @@
       "Game guides",
       "Fan resource"
     ],
-    "description": "An independent browser-game guide and portal for Curve Rush and related timing and movement games. It credits AZGames, explains the hold-to-descend and release-to-launch controls, and offers troubleshooting for the browser player.",
+    "description": "An independent browser-game guide and portal for Curve Rush and related timing and movement games. It credits AZGames, explains the hold-to-descend and release-to-launch controls, and offers troubleshooting for the browser player."
+    "id": "ant-games",
+    "name": "Ant Games",
+    "url": "https://antgames.ai/",
+    "type": "website",
+    "category": "websites",
+    "tags": [
+      "Indie",
+      "Browser",
+      "3D",
+      "Strategy",
+      "Simulation"
+    ],
+    "description": "Free, no pay to win, no sign-up original browser games playable on desktop and mobile.",
     "featured": false,
     "status": "active"
   }
